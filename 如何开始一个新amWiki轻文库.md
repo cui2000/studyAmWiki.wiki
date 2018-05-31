@@ -72,3 +72,21 @@
 2. PC 端使用左侧导航栏、移动端使用右上角弹出菜单来切换页面。
 3. 在导航栏顶部，可以使用筛选功能通过输入关键词对整个导航目录进行筛选。
 4. 如果存在页内目录，直接点击，页内目录使用 hash 滚动；同时您可以直接带 hash 分享，以方便他人快速浏览指定内容。
+
+
+## 可能碰到的异常
+1. Atom安装报错，可以采用下载zip包的方式安装，地址：[https://github.com/atom/atom/releases/latest](https://github.com/atom/atom/releases/latest)
+2. Cannot load the system dictionary for zh-CN，可以禁用spell-check插件，Settings -> Packages
+
+
+## 导出到github项目wiki
+1. 在 config.json 中配置参数 github-url  
+![](amWiki/images/config_github.png)
+2. clone 项目的wiki到本地，项目的wiki其实也是一个小的git仓库，在wiki页面右下角可以看到地址  
+![](amWiki/images/clone_address.png)
+3. 在Atom的菜单 "amWiki轻文库" -> "导出当前文库为 Github Wiki"  
+![](amWiki/images/menu_export2wiki.png)
+4. 在弹出的对话框中选择clone的仓库地址文件夹  
+![](amWiki/images/select_cloneFolder.png)
+5. push到远程仓库即可看到效果  
+![](amWiki/images/push_result.png)
